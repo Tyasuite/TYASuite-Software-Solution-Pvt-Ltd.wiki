@@ -1,10 +1,14 @@
 
 ![Plug and Play Cloud ERP Solutions](https://www.tyasuite.com/)
 **[Plug and Play Cloud ERP Solutions](https://www.tyasuite.com/) to streamline your Business**
+
 **Transforming Business through Automation**
 Your Unified software suite for all your business needs all under one place, a complete plug and play cloud ERP solution, design to fill the gaps in the vendor management, procurement to pay, and payments processes for a smoother, error-free, automated and streamline functionality.
+
 **Business made Simple**
+
 **End to End Cloud ERP Solutions**
+
 **Procurement to Pay Tool**
 Improve the accuracy with the efficiency of the entire procurement-to-pay process.
 **Project Management Tool**
